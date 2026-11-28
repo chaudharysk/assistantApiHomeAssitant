@@ -1,23 +1,16 @@
-# GPT-3 Powered Home Assistant(FULL CODE AND TUTORIAL WILL BE UPLOADED SOON)
+# GPT-Assisted Smart Home Prototype
 
-Welcome to the GPT-3 Powered Home Assistant project! This home assistant leverages the capabilities of GPT-3, the Open API Assistants API, and the Tuya IoT Cloud to provide a versatile and intelligent smart home experience.
+An early experiment combining OpenAI's Assistants API, a Streamlit interface and the Tuya IoT Cloud to explore natural-language interaction with smart lighting.
 
-## Features
+## Repository contents
 
-- **GPT-3 Integration:** Leverage the power of OpenAI's GPT-3 for natural language understanding and generation, enabling intuitive interactions with your home assistant.
+- [smartHome.py](smartHome.py): conversational application and function dispatch.
+- [Tuya.py](Tuya.py): integrations for light status, switching, brightness and colour temperature.
 
-- **Open API Assistants API:** Utilize the Open API Assistants API to enhance the conversational abilities of your home assistant. The API enables seamless communication and interaction with various external services.
+The prototype uses Python, Streamlit, the OpenAI Python client, Tuya's Python SDK and other supporting libraries. It imports a local `credential` module that is not included in the repository.
 
-- **Tuya IoT Cloud Integration:** Connect your smart devices using the Tuya IoT Cloud, allowing for centralized control and monitoring of a wide range of IoT devices.
+## Project status
 
-## Documentation
+This is a historical December 2023 prototype. Its API integrations need review against current service versions before it can be used again. Keep keys and device credentials in local configuration, never in version control. Review any device-control action on test hardware before connecting real equipment.
 
-Detailed documentation on how to use and extend the functionality of this home assistant will be uploaded soon. Stay tuned for updates!
-
-## Contributing
-
-We welcome contributions from the community. If you have ideas for improvements, bug reports, or new features, please open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+See also [Multimode Smart Light](https://github.com/chaudharysk/Multimode-Smart-Light).
